@@ -1,0 +1,93 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings - Stackly AI Intelligence</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">
+          <img src="assets/logo_white.webp" alt="Stackly AI Intelligence">
+        </div>
+        <button class="sidebar-close" id="sidebarClose" aria-label="Close sidebar">&#10005;</button>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="admin-dashboard.html" class="nav-link">Dashboard</a>
+        <a href="admin-users.html" class="nav-link">Users Management</a>
+        <a href="admin-courses.html" class="nav-link">Courses</a>
+        <a href="admin-analytics.html" class="nav-link">Analytics</a>
+        <a href="admin-settings.html" class="nav-link active">Settings</a>
+        <a href="login.html" class="nav-link logout">Logout</a>
+      </nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <div class="main-content">
+      <header class="topbar">
+        <div class="topbar-logo">
+          <img src="assets/logo_white.webp" alt="Stackly AI Intelligence">
+        </div>
+        <div class="topbar-right">
+          <span class="user-greeting">Welcome, <strong id="adminName">Admin</strong></span>
+        </div>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+      <main class="content">
+        <section class="page-header">
+          <h2>Settings</h2>
+          <p>Configure platform settings, email templates, and system preferences.</p>
+        </section>
+
+        <section class="dashboard-section admin-settings">
+          <h3>General Settings</h3>
+          <div class="settings-list">
+            <div class="setting-item"><span>Platform Name</span><span class="setting-value">Stackly AI</span><button class="btn btn-sm btn-outline">Edit</button></div>
+            <div class="setting-item"><span>Support Email</span><span class="setting-value">support@stackly.ai</span><button class="btn btn-sm btn-outline">Edit</button></div>
+            <div class="setting-item"><span>Default Language</span><span class="setting-value">English</span><button class="btn btn-sm btn-outline">Edit</button></div>
+          </div>
+        </section>
+
+        <section class="dashboard-section email-templates">
+          <h3>Email Templates</h3>
+          <div class="template-list">
+            <div class="template-item"><span>Welcome Email</span><button class="btn btn-sm btn-outline">Edit</button></div>
+            <div class="template-item"><span>Password Reset</span><button class="btn btn-sm btn-outline">Edit</button></div>
+            <div class="template-item"><span>Course Completion</span><button class="btn btn-sm btn-outline">Edit</button></div>
+            <div class="template-item"><span>Weekly Digest</span><button class="btn btn-sm btn-outline">Edit</button></div>
+          </div>
+        </section>
+
+        <section class="dashboard-section system-config">
+          <h3>System Configuration</h3>
+          <div class="config-grid">
+            <div class="config-item"><span>Session Timeout</span><span class="config-value">30 min</span></div>
+            <div class="config-item"><span>Max Upload Size</span><span class="config-value">50 MB</span></div>
+            <div class="config-item"><span>Backup Frequency</span><span class="config-value">Daily</span></div>
+            <div class="config-item"><span>Maintenance Window</span><span class="config-value">02:00 AM</span></div>
+          </div>
+        </section>
+
+        <section class="dashboard-section security-settings">
+          <h3>Security</h3>
+          <div class="security-actions">
+            <button class="btn btn-outline btn-sm">Firewall Rules</button>
+            <button class="btn btn-outline btn-sm">API Keys</button>
+            <button class="btn btn-outline btn-sm">Audit Log</button>
+            <button class="btn btn-outline btn-sm">IP Whitelist</button>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/admin-dashboard.js"></script>
+</body>
+</html>

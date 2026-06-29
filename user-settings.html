@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings - Stackly AI Intelligence</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">
+          <img src="assets/logo_white.webp" alt="Stackly AI Intelligence">
+        </div>
+        <button class="sidebar-close" id="sidebarClose" aria-label="Close sidebar">&#10005;</button>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="user-dashboard.html" class="nav-link">Dashboard</a>
+        <a href="user-profile.html" class="nav-link">My Profile</a>
+        <a href="user-courses.html" class="nav-link">My Courses</a>
+        <a href="user-projects.html" class="nav-link">My Projects</a>
+        <a href="user-settings.html" class="nav-link active">Settings</a>
+        <a href="login.html" class="nav-link logout">Logout</a>
+      </nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <div class="main-content">
+      <header class="topbar">
+        <div class="topbar-logo">
+          <img src="assets/logo_white.webp" alt="Stackly AI Intelligence">
+        </div>
+        <div class="topbar-right">
+          <span class="user-greeting">Welcome, <strong id="userName">Alex</strong></span>
+        </div>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+      <main class="content">
+        <section class="page-header">
+          <h2>Settings</h2>
+          <p>Manage your account, notifications, and privacy preferences.</p>
+        </section>
+
+        <section class="dashboard-section settings-section">
+          <h3>Account Settings</h3>
+          <div class="settings-list">
+            <div class="setting-item"><span>Username</span><span class="setting-value">alex_johnson</span></div>
+            <div class="setting-item"><span>Email</span><span class="setting-value">alex.johnson@gmail.com</span></div>
+            <div class="setting-item"><span>Timezone</span><span class="setting-value">UTC -8</span></div>
+          </div>
+        </section>
+
+        <section class="dashboard-section notification-settings">
+          <h3>Notification Preferences</h3>
+          <div class="toggle-list">
+            <div class="toggle-item"><span>Course updates</span><label class="toggle"><input type="checkbox" checked><span class="toggle-slider"></span></label></div>
+            <div class="toggle-item"><span>Project reminders</span><label class="toggle"><input type="checkbox" checked><span class="toggle-slider"></span></label></div>
+            <div class="toggle-item"><span>Weekly digest</span><label class="toggle"><input type="checkbox"><span class="toggle-slider"></span></label></div>
+            <div class="toggle-item"><span>Marketing emails</span><label class="toggle"><input type="checkbox"><span class="toggle-slider"></span></label></div>
+          </div>
+        </section>
+
+        <section class="dashboard-section privacy-settings">
+          <h3>Privacy</h3>
+          <div class="toggle-list">
+            <div class="toggle-item"><span>Show profile to others</span><label class="toggle"><input type="checkbox" checked><span class="toggle-slider"></span></label></div>
+            <div class="toggle-item"><span>Share learning progress</span><label class="toggle"><input type="checkbox" checked><span class="toggle-slider"></span></label></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/user-dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In - Stackly AI Intelligence</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <div class="login-page">
+    <div class="login-card">
+      <a href="index.html" class="back-link">&larr; Go Back Home</a>
+      <a href="#" class="logo" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <img src="assets/logo_white.webp" alt="Stackly AI Intelligence" width="140">
+      </a>
+      <h1 class="login-title">Welcome Back</h1>
+      <p class="login-subtitle">Sign in to your Stackly account</p>
+      <form class="login-form" id="loginForm" novalidate>
+        <div class="form-group">
+          <label for="loginEmail">Email</label>
+          <div class="input-wrapper">
+            <span class="input-icon">&#9993;</span>
+            <input type="email" id="loginEmail" name="email" placeholder="Enter your Gmail address" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <div class="input-wrapper">
+            <span class="input-icon">&#128274;</span>
+            <input type="password" id="loginPassword" name="password" placeholder="Enter password" required>
+            <span class="toggle-password" id="toggleLoginPassword" role="button" tabindex="0">&#128065;</span>
+          </div>
+        </div>
+        <div class="role-selection">
+          <label>Select Role</label>
+          <div class="role-options">
+            <label class="role-option">
+              <input type="radio" name="role" value="user" checked>
+              <span class="role-label">&#128100; User</span>
+            </label>
+            <label class="role-option">
+              <input type="radio" name="role" value="admin">
+              <span class="role-label">&#128737; Admin</span>
+            </label>
+          </div>
+        </div>
+        <div class="form-actions">
+          <a href="error-404.html" class="forgot-password">Forgot Password?</a>
+        </div>
+        <button type="submit" class="btn btn-gradient btn-full btn-lg">Sign In</button>
+      </form>
+      <p class="auth-switch">Don't have an account? <a href="signup.html">Sign Up</a></p>
+    </div>
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

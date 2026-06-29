@@ -1,0 +1,127 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Courses - Stackly AI Intelligence</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">
+          <img src="assets/logo_white.webp" alt="Stackly AI Intelligence">
+        </div>
+        <button class="sidebar-close" id="sidebarClose" aria-label="Close sidebar">&#10005;</button>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="user-dashboard.html" class="nav-link">Dashboard</a>
+        <a href="user-profile.html" class="nav-link">My Profile</a>
+        <a href="user-courses.html" class="nav-link active">My Courses</a>
+        <a href="user-projects.html" class="nav-link">My Projects</a>
+        <a href="user-settings.html" class="nav-link">Settings</a>
+        <a href="login.html" class="nav-link logout">Logout</a>
+      </nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <div class="main-content">
+      <header class="topbar">
+        <div class="topbar-logo">
+          <img src="assets/logo_white.webp" alt="Stackly AI Intelligence">
+        </div>
+        <div class="topbar-right">
+          <span class="user-greeting">Welcome, <strong id="userName">Alex</strong></span>
+        </div>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+      <main class="content">
+        <section class="page-header">
+          <h2>My Courses</h2>
+          <p>Track your enrolled courses, recommendations, and learning path.</p>
+        </section>
+
+        <section class="dashboard-section my-courses">
+          <h3>Enrolled Courses</h3>
+          <div class="courses-grid">
+            <div class="course-card">
+              <div class="course-thumb" style="background:#6c5ce7;">AI</div>
+              <div class="course-body">
+                <h4>Introduction to AI</h4>
+                <p>Foundations of artificial intelligence and problem-solving.</p>
+                <div class="course-progress"><span style="width:75%"></span></div>
+                <span class="progress-text">75% Complete</span>
+              </div>
+            </div>
+            <div class="course-card">
+              <div class="course-thumb" style="background:#00b894;">ML</div>
+              <div class="course-body">
+                <h4>Machine Learning 101</h4>
+                <p>Supervised and unsupervised learning algorithms.</p>
+                <div class="course-progress"><span style="width:40%"></span></div>
+                <span class="progress-text">40% Complete</span>
+              </div>
+            </div>
+            <div class="course-card">
+              <div class="course-thumb" style="background:#fd79a8;">DS</div>
+              <div class="course-body">
+                <h4>Data Structures</h4>
+                <p>Essential data structures for efficient computing.</p>
+                <div class="course-progress"><span style="width:100%"></span></div>
+                <span class="progress-text">Completed</span>
+              </div>
+            </div>
+            <div class="course-card">
+              <div class="course-thumb" style="background:#fdcb6e;">PY</div>
+              <div class="course-body">
+                <h4>Python Basics</h4>
+                <p>Core Python programming from zero to hero.</p>
+                <div class="course-progress"><span style="width:100%"></span></div>
+                <span class="progress-text">Completed</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="dashboard-section course-recommendations">
+          <h3>Recommended for You</h3>
+          <div class="rec-courses-grid">
+            <div class="rec-card"><span class="rec-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></span><h4>Deep Learning</h4><p>Neural networks &amp; advanced AI</p></div>
+            <div class="rec-card"><span class="rec-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span><h4>Data Science</h4><p>Statistics &amp; data visualization</p></div>
+            <div class="rec-card"><span class="rec-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="12" rx="2"/><rect x="9" y="8" width="6" height="4" rx="1"/><path d="M9 2v2"/><path d="M15 2v2"/><circle cx="9" cy="12" r=".5"/><circle cx="15" cy="12" r=".5"/></svg></span><h4>Robotics</h4><p>Automation &amp; control systems</p></div>
+            <div class="rec-card"><span class="rec-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/></svg></span><h4>Cloud AI</h4><p>Deploying AI on cloud platforms</p></div>
+          </div>
+        </section>
+
+        <section class="dashboard-section learning-path">
+          <h3>Your Learning Path</h3>
+          <div class="path-steps">
+            <div class="path-step completed"><span class="step-marker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span class="step-label">Python Basics</span></div>
+            <div class="path-step completed"><span class="step-marker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span class="step-label">Data Structures</span></div>
+            <div class="path-step active"><span class="step-marker"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"/></svg></span><span class="step-label">Introduction to AI</span></div>
+            <div class="path-step active"><span class="step-marker"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"/></svg></span><span class="step-label">Machine Learning 101</span></div>
+            <div class="path-step pending"><span class="step-marker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/></svg></span><span class="step-label">Deep Learning</span></div>
+            <div class="path-step pending"><span class="step-marker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/></svg></span><span class="step-label">Computer Vision</span></div>
+          </div>
+        </section>
+
+        <section class="dashboard-section course-wishlist">
+          <h3>Wishlist</h3>
+          <div class="wishlist-items">
+            <div class="wishlist-item"><span>Natural Language Processing</span><span class="wishlist-status">Not Started</span></div>
+            <div class="wishlist-item"><span>Reinforcement Learning</span><span class="wishlist-status">Not Started</span></div>
+            <div class="wishlist-item"><span>AI Ethics &amp; Governance</span><span class="wishlist-status">Not Started</span></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/user-dashboard.js"></script>
+</body>
+</html>

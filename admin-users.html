@@ -1,0 +1,109 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Users Management - Stackly AI Intelligence</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">
+          <img src="assets/logo_white.webp" alt="Stackly AI Intelligence">
+        </div>
+        <button class="sidebar-close" id="sidebarClose" aria-label="Close sidebar">&#10005;</button>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="admin-dashboard.html" class="nav-link">Dashboard</a>
+        <a href="admin-users.html" class="nav-link active">Users Management</a>
+        <a href="admin-courses.html" class="nav-link">Courses</a>
+        <a href="admin-analytics.html" class="nav-link">Analytics</a>
+        <a href="admin-settings.html" class="nav-link">Settings</a>
+        <a href="login.html" class="nav-link logout">Logout</a>
+      </nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <div class="main-content">
+      <header class="topbar">
+        <div class="topbar-logo">
+          <img src="assets/logo_white.webp" alt="Stackly AI Intelligence">
+        </div>
+        <div class="topbar-right">
+          <span class="user-greeting">Welcome, <strong id="adminName">Admin</strong></span>
+        </div>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+      <main class="content">
+        <section class="page-header">
+          <h2>Users Management</h2>
+          <p>Manage all registered users, roles, and invitations.</p>
+        </section>
+
+        <section class="dashboard-section users-management">
+          <h3>All Users</h3>
+          <div class="user-mgmt-actions">
+            <button class="btn btn-primary btn-sm">+ Add User</button>
+            <button class="btn btn-outline btn-sm">Export</button>
+            <button class="btn btn-outline btn-sm">Filter</button>
+          </div>
+          <div class="table-wrapper">
+            <table class="users-table">
+              <thead>
+                <tr><th>Name</th><th>Email</th><th>Role</th><th>Status</th><th>Action</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Sarah Chen</td><td>sarah.chen@gmail.com</td><td>User</td><td><span class="status active">Active</span></td><td><button class="btn btn-xs btn-outline">Edit</button></td></tr>
+                <tr><td>Marcus Rivera</td><td>marcus.r@gmail.com</td><td>User</td><td><span class="status active">Active</span></td><td><button class="btn btn-xs btn-outline">Edit</button></td></tr>
+                <tr><td>Emily Watson</td><td>emily.w@gmail.com</td><td>Admin</td><td><span class="status active">Active</span></td><td><button class="btn btn-xs btn-outline">Edit</button></td></tr>
+                <tr><td>James Kim</td><td>james.kim@gmail.com</td><td>User</td><td><span class="status inactive">Inactive</span></td><td><button class="btn btn-xs btn-outline">Edit</button></td></tr>
+                <tr><td>Priya Sharma</td><td>priya.s@gmail.com</td><td>User</td><td><span class="status active">Active</span></td><td><button class="btn btn-xs btn-outline">Edit</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="dashboard-section user-registration-stats">
+          <h3>User Registration Trends</h3>
+          <div class="chart-bars" style="height:100px;">
+            <div class="bar" style="height:30%"></div>
+            <div class="bar" style="height:45%"></div>
+            <div class="bar" style="height:40%"></div>
+            <div class="bar" style="height:65%"></div>
+            <div class="bar" style="height:55%"></div>
+            <div class="bar" style="height:80%"></div>
+            <div class="bar" style="height:70%"></div>
+            <div class="bar" style="height:90%"></div>
+          </div>
+        </section>
+
+        <section class="dashboard-section user-roles">
+          <h3>User Roles</h3>
+          <div class="roles-grid">
+            <div class="role-card"><span class="role-count">2,340</span><span class="role-label">Learners</span></div>
+            <div class="role-card"><span class="role-count">420</span><span class="role-label">Instructors</span></div>
+            <div class="role-card"><span class="role-count">87</span><span class="role-label">Admins</span></div>
+          </div>
+        </section>
+
+        <section class="dashboard-section invite-users">
+          <h3>Invite New Users</h3>
+          <form class="invite-form" id="inviteForm">
+            <div class="form-row"><input type="email" placeholder="Enter email address" required></div>
+            <div class="form-row"><select><option>Learner</option><option>Instructor</option><option>Admin</option></select></div>
+            <button type="submit" class="btn btn-primary btn-sm">Send Invite</button>
+          </form>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/admin-dashboard.js"></script>
+</body>
+</html>

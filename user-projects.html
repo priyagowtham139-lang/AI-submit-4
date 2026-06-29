@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects - Stackly AI Intelligence</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">
+          <img src="assets/logo_white.webp" alt="Stackly AI Intelligence">
+        </div>
+        <button class="sidebar-close" id="sidebarClose" aria-label="Close sidebar">&#10005;</button>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="user-dashboard.html" class="nav-link">Dashboard</a>
+        <a href="user-profile.html" class="nav-link">My Profile</a>
+        <a href="user-courses.html" class="nav-link">My Courses</a>
+        <a href="user-projects.html" class="nav-link active">My Projects</a>
+        <a href="user-settings.html" class="nav-link">Settings</a>
+        <a href="login.html" class="nav-link logout">Logout</a>
+      </nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <div class="main-content">
+      <header class="topbar">
+        <div class="topbar-logo">
+          <img src="assets/logo_white.webp" alt="Stackly AI Intelligence">
+        </div>
+        <div class="topbar-right">
+          <span class="user-greeting">Welcome, <strong id="userName">Alex</strong></span>
+        </div>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+      <main class="content">
+        <section class="page-header">
+          <h2>My Projects</h2>
+          <p>Manage your active and completed projects, templates, and teams.</p>
+        </section>
+
+        <section class="dashboard-section projects-section">
+          <h3>Active Projects</h3>
+          <div class="projects-grid">
+            <div class="project-card">
+              <div class="project-header"><h4>AI Chatbot</h4><span class="project-status in-progress">In Progress</span></div>
+              <p>Building a conversational AI assistant using NLP.</p>
+              <div class="project-meta"><span>Deadline: Jul 15</span><span>Team: 3</span></div>
+              <div class="project-progress"><span style="width:60%"></span></div>
+            </div>
+            <div class="project-card">
+              <div class="project-header"><h4>Image Classifier</h4><span class="project-status in-progress">In Progress</span></div>
+              <p>CNN-based image recognition for medical imaging.</p>
+              <div class="project-meta"><span>Deadline: Aug 01</span><span>Team: 2</span></div>
+              <div class="project-progress"><span style="width:35%"></span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="dashboard-section completed-projects">
+          <h3>Completed Projects</h3>
+          <div class="completed-list">
+            <div class="completed-item"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span><span>Sales Data Analyzer</span><span class="project-status done">Done</span></div>
+            <div class="completed-item"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span><span>Spam Detector</span><span class="project-status done">Done</span></div>
+            <div class="completed-item"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span><span>Stock Price Predictor</span><span class="project-status done">Done</span></div>
+          </div>
+        </section>
+
+        <section class="dashboard-section project-templates">
+          <h3>Project Templates</h3>
+          <div class="templates-grid">
+            <div class="template-card"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span><h4>Research Paper Analyzer</h4><p>Extract insights from academic papers</p></div>
+            <div class="template-card"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span><h4>Recommendation Engine</h4><p>Build a product recommender</p></div>
+            <div class="template-card"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg></span><h4>Speech-to-Text App</h4><p>Transcribe audio with AI</p></div>
+          </div>
+        </section>
+
+        <section class="dashboard-section collaboration">
+          <h3>Team Collaboration</h3>
+          <div class="collab-teams">
+            <div class="collab-team"><span class="team-name">AI Research Group</span><span class="team-members">5 members</span></div>
+            <div class="collab-team"><span class="team-name">Data Science Squad</span><span class="team-members">3 members</span></div>
+            <div class="collab-team"><span class="team-name">Robotics Lab</span><span class="team-members">4 members</span></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/user-dashboard.js"></script>
+</body>
+</html>

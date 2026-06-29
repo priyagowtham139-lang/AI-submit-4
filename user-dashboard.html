@@ -1,0 +1,115 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Dashboard - Stackly AI Intelligence</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">
+          <img src="assets/logo_white.webp" alt="Stackly AI Intelligence">
+        </div>
+        <button class="sidebar-close" id="sidebarClose" aria-label="Close sidebar">&#10005;</button>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="user-dashboard.html" class="nav-link active">Dashboard</a>
+        <a href="user-profile.html" class="nav-link">My Profile</a>
+        <a href="user-courses.html" class="nav-link">My Courses</a>
+        <a href="user-projects.html" class="nav-link">My Projects</a>
+        <a href="user-settings.html" class="nav-link">Settings</a>
+        <a href="login.html" class="nav-link logout">Logout</a>
+      </nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <div class="main-content">
+      <header class="topbar">
+        <div class="topbar-logo">
+          <img src="assets/logo_white.webp" alt="Stackly AI Intelligence">
+        </div>
+        <div class="topbar-right">
+          <span class="user-greeting">Welcome, <strong id="userName">Alex</strong></span>
+        </div>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+      <main class="content">
+        <section class="page-header">
+          <h2>Dashboard</h2>
+          <p>Welcome back, <strong id="userNameHeader">Alex</strong>! Here's your learning overview.</p>
+        </section>
+        <section class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon courses-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+            <div class="stat-info">
+              <span class="stat-value" id="coursesEnrolled">12</span>
+              <span class="stat-label">Courses Enrolled</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon projects-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s8 4 8 11c0 4-8 9-8 9s-8-5-8-9c0-7 8-11 8-11z"/><circle cx="12" cy="11" r="3"/></svg></div>
+            <div class="stat-info">
+              <span class="stat-value" id="projectsCompleted">8</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon certs-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></div>
+            <div class="stat-info">
+              <span class="stat-value" id="certificates">5</span>
+              <span class="stat-label">Certificates</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon hours-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div class="stat-info">
+              <span class="stat-value" id="hoursLearned">247</span>
+              <span class="stat-label">Hours Learned</span>
+            </div>
+          </div>
+        </section>
+        <div class="dashboard-grid">
+          <section class="dashboard-section recent-activity">
+            <h3>Recent Activity</h3>
+            <ul class="activity-list" id="activityList">
+              <li class="activity-item"><span class="activity-dot"></span>Completed "Python Basics" module</li>
+              <li class="activity-item"><span class="activity-dot"></span>Started "Machine Learning 101" course</li>
+              <li class="activity-item"><span class="activity-dot"></span>Submitted AI project milestone</li>
+              <li class="activity-item"><span class="activity-dot"></span>Earned "Data Structures" certificate</li>
+              <li class="activity-item"><span class="activity-dot"></span>Joined "AI Ethics" discussion group</li>
+            </ul>
+          </section>
+          <section class="dashboard-section upcoming-events">
+            <h3>Upcoming Events</h3>
+            <ul class="events-list" id="eventsList">
+              <li class="event-item">
+                <span class="event-date">Jun 25</span>
+                <span class="event-name">AI Workshop: Neural Networks</span>
+              </li>
+              <li class="event-item">
+                <span class="event-date">Jun 28</span>
+                <span class="event-name">Project Review Session</span>
+              </li>
+              <li class="event-item">
+                <span class="event-date">Jul 02</span>
+                <span class="event-name">Guest Lecture: Industry Trends</span>
+              </li>
+            </ul>
+          </section>
+        </div>
+
+
+      </main>
+    </div>
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/user-dashboard.js"></script>
+</body>
+</html>
